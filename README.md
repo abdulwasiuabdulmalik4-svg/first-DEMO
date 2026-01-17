@@ -1,2 +1,1 @@
-OLA
-TUNDE
+print("hello world")
